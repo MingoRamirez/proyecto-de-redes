@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conceptos de Redes de Computadoras 🌐</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Agregar navbar para cerrar sesión -->
+    <nav class="navbar" style="justify-content: space-between; padding: 15px 20px; background: rgba(30, 60, 114, 0.9);">
+        <div class="logo">
+            <h2>🎓 Curso de Redes</h2>
+        </div>
+        <div class="nav-buttons">
+            <span id="userWelcome" style="margin-right: 15px;"></span>
+            <button onclick="cerrarSesion()" class="btn btn-outline">Cerrar Sesión</button>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Conceptos Fundamentales de Redes 💡</h1>
+        <p>Selecciona un tema para ver sus definiciones y ejemplos.</p>
+    </header>
+
+    <main class="niveles-container">
+        
+        <section class="nivel nivel-1">
+            <h2>Nivel 1: Fundamentos de Redes (Principiante)</h2>
+            <button class="boton-tema principiante" data-modal="modal-1-1">🔹 Introducción a Redes</button>
+            <button class="boton-tema principiante" data-modal="modal-1-2">🔹 Clasificación y Topologías</button>
+        </section>
+
+        <section class="nivel nivel-2">
+            <h2> Nivel 2: Modelos y Arquitecturas (Intermedio)</h2>
+            <button class="boton-tema intermedio" data-modal="modal-2-1">🔹 Modelos de Comunicación</button>
+            <button class="boton-tema intermedio" data-modal="modal-2-2">🔹 Medios de Transmisión</button>
+        </section>
+
+        <section class="nivel nivel-3">
+            <h2> Nivel 3: Hardware y Direccionamiento</h2>
+            <button class="boton-tema intermedio-avanzado" data-modal="modal-3-1">🔹 Hardware de Red</button>
+            <button class="boton-tema intermedio-avanzado" data-modal="modal-3-2">🔹 Subnetting (Subredes)</button>
+        </section>
+
+        <section class="nivel nivel-4">
+            <h2> Nivel 4: Protocolos (Avanzado)</h2>
+            <button class="boton-tema avanzado" data-modal="modal-4-1">🔹 Transporte de Datos (TCP/UDP)</button>
+            <button class="boton-tema avanzado" data-modal="modal-4-2">🔹 Protocolos de Aplicación</button>
+            <button class="boton-tema avanzado" data-modal="modal-4-3">🔹 Evaluación y Rendimiento</button>
+        </section>
+
+        <section class="nivel nivel-5">
+            <h2> Nivel 5: Tecnologías Emergentes</h2>
+            <button class="boton-tema complementario" data-modal="modal-5-1">🔹 Redes Inalámbricas</button>
+        </section>
+
+    </main>
+
+    <div id="modal-1-1" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3>Introducción a las Redes de Computadoras</h3>
+            <p><strong>Orígenes y evolución:</strong> El precursor fue ARPANET (década de 1960), que introdujo la conmutación de paquetes, clave para la robustez de Internet. Evolucionó a la Internet moderna con el desarrollo de TCP/IP y la World Wide Web. Ejemplo: El paso de una red militar/académica a la infraestructura global que usamos hoy.</p>
+            <p><strong>Conceptos básicos:</strong> Una red es un conjunto de **nodos** (dispositivos) interconectados que comparten recursos e información bajo **protocolos** (reglas de comunicación). Ejemplo: Tu red doméstica donde un router conecta tu PC, teléfono e impresora.</p>
+            <p><strong>Aplicaciones:</strong> Permiten la comunicación global, el uso compartido de recursos (impresoras, archivos) y el comercio electrónico. Ejemplo: Enviar un correo electrónico o imprimir un documento desde cualquier PC de la oficina.</p>
+        </div>
+    </div>
+
+    <div id="modal-1-2" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3>Clasificación y Estructura General</h3>
+            <p><strong>Clasificación:</strong> Se basa en el área geográfica: **LAN** (Local Area Network - oficina, casa), **MAN** (Metropolitan Area Network - ciudad), **WAN** (Wide Area Network - países/Internet). Ejemplo: La red interna de un campus universitario es una LAN o, a veces, una MAN.</p>
+            <p><strong>Topologías de Redes:</strong> La disposición física o lógica de los nodos. La **Estrella** (todos a un punto central, como un switch) es la más común. Otras incluyen **Bus**, **Anillo** y **Malla** (alta redundancia).</p>
+        </div>
+    </div>
+
+    <div id="modal-2-1" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3>Modelos de Comunicación</h3>
+            <p><strong>Modelo OSI (7 Capas):</strong> Marco conceptual. La **Capa 3 (Red)** se encarga del direccionamiento lógico (IP) y la determinación de rutas. La **Capa 4 (Transporte)** gestiona la comunicación extremo a extremo.</p>
+            <p><strong>Modelo TCP/IP (4 Capas):</strong> Modelo práctico usado en Internet. Consolidado, con capas como **Internet** (equivalente a la Red de OSI) y **Aplicación** (combina Sesión, Presentación y Aplicación de OSI).</p>
+        </div>
+    </div>
+
+    <div id="modal-2-2" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3>Medios de Transmisión y Cableado</h3>
+            <p><strong>Transmisión:</strong> **Digital** (bits, pulsos, resistente al ruido) es usada por computadoras. **Analógica** (ondas continuas) es usada por radio.</p>
+            <p><strong>Medios:</strong> **Cobre** (impulsos eléctricos, ej: cable Ethernet), **Fibra Óptica** (luz, alta velocidad e inmunidad a interferencias, WANs) e **Inalámbrico** (ondas electromagnéticas, Wi-Fi).</p>
+            <p><strong>Cableado Estructurado:</strong> Sistema estandarizado y organizado (racks, *patch panels*) que garantiza la flexibilidad y fácil gestión de la infraestructura de telecomunicaciones de un edificio.</p>
+        </div>
+    </div>
+
+    <div id="modal-3-1" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3>Hardware de Red</h3>
+            <p><strong>Switch:</strong> Opera en Capa 2 (Enlace). Conecta dispositivos en una LAN. Aprende direcciones MAC y envía tráfico solo al destino específico.</p>
+            <p><strong>Router:</strong> Opera en Capa 3 (Red). Interconecta redes diferentes (LANs con WANs) y usa direcciones IP para determinar la mejor ruta.</p>
+            <p><strong>Access Point (AP):</strong> Crea una red inalámbrica (WLAN) a partir de una conexión cableada.</p>
+        </div>
+    </div>
+
+    <div id="modal-3-2" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3>Direccionamiento y Subnetting</h3>
+            <p><strong>Subnetting:</strong> Proceso de dividir una red IP grande en subredes más pequeñas y manejables para mejorar la eficiencia y la seguridad. Se define con la **Máscara de Subred**.</p>
+            <p><strong>Cálculo de Rangos IP:</strong> La operación para determinar, dada una dirección y una máscara, la dirección de la red, la de *broadcast* y el rango de direcciones utilizables para los *hosts*. Ejemplo: una máscara $/26$ ($255.255.255.192$) crea cuatro subredes.</p>
+        </div>
+    </div>
+
+    <div id="modal-4-1" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3>Transporte de Datos: TCP y UDP</h3>
+            <p><strong>TCP (Transmission Control Protocol):</strong> **Orientado a la conexión** y **confiable**. Garantiza la entrega, el orden y corrige errores. Uso: HTTP, FTP, SMTP (datos donde la integridad es vital).</p>
+            <p><strong>UDP (User Datagram Protocol):** **Sin conexión** y **no confiable**. Más rápido, con menos *overhead*. No garantiza la llegada ni el orden. Uso: VoIP, videojuegos, DNS (*streaming* y aplicaciones sensibles al tiempo).</p>
+        </div>
+    </div>
+
+    <div id="modal-4-2" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3>Protocolos de Aplicación</h3>
+            <p><strong>DNS:</strong> Traduce nombres de dominio (ej: *google.com*) a direcciones IP.</p>
+            <p><strong>DHCP:</strong> Asigna direcciones IP y configuraciones automáticamente a los dispositivos de una red.</p>
+            <p><strong>HTTP/HTTPS:</strong> Protocolo para la web. HTTPS es la versión segura (encriptada con SSL/TLS).</p>
+            <p><strong>SMTP/IMAP/POP3:</strong> SMTP (envío de correo). IMAP/POP3 (recepción de correo; IMAP es moderno y sincroniza en el servidor).</p>
+        </div>
+    </div>
+
+    <div id="modal-4-3" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3>Evaluación y Rendimiento</h3>
+            <p><strong>Ancho de Banda:</strong> Capacidad máxima de datos que se pueden transferir (bps). Es el tamaño de la tubería.</p>
+            <p><strong>Latencia:</strong> Tiempo que tarda un paquete en viajar de origen a destino (retardo). Bajar latencia es clave para juegos y VoIP.</p>
+            <p><strong>Jitter:</strong> Variación en la latencia. Un *jitter* alto provoca cortes en llamadas o *streaming*.</p>
+        </div>
+    </div>
+
+    <div id="modal-5-1" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3>Redes Inalámbricas</h3>
+            <p><strong>Estándares:</strong> **Wi-Fi** (IEEE 802.11) para LANs y **Bluetooth** para PANs (corto alcance).</p>
+            <p><strong>Seguridad:</strong> Es fundamental debido al medio compartido. Los protocolos de cifrado como **WPA3** protegen el acceso y el tráfico de la red contra intrusiones y escuchas.</p>
+        </div>
+    </div>
+
+<script>
+        // Verificar si el usuario está logueado al cargar la página
+        document.addEventListener('DOMContentLoaded', function() {
+            const usuario = JSON.parse(localStorage.getItem('usuario'));
+            
+            if (!usuario) {
+                // Si no hay usuario logueado, redirigir al login
+                alert('Debes iniciar sesión para acceder al curso');
+                window.location.href = 'login.html';
+                return;
+            }
+            
+            // Mostrar bienvenida al usuario
+            document.getElementById('userWelcome').textContent = `Bienvenido, ${usuario.nombre}`;
+            console.log('Usuario accediendo al curso:', usuario);
+        });
+
+        // Función para cerrar sesión
+        function cerrarSesion() {
+            if (confirm('¿Estás seguro de que quieres cerrar sesión?')) {
+                localStorage.removeItem('usuario');
+                window.location.href = 'inicio.html';
+            }
+        }
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
